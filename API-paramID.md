@@ -1,4 +1,5 @@
 // General	
+```
 1008_00	 OD_manufacturerDeviceName                                   
 100A_00	 OD_manufacturerSoftwareVersion                              
 2050_00	 OD_sysChargePointModel                                      
@@ -19,9 +20,11 @@
 21A1_00	 OD_sysFeatureCode                                           
 204D_01	 OD_sysModuleHardwareRevision                                
 204D_03	 OD_sysModuleHardwareRevision                                
-2610_00	 OD_allowAlphaRelease                                        
+2610_00	 OD_allowAlphaRelease        
+```                                
 	
-// Power settings                                                                                               	
+// Power settings           
+```                                                                                    	
 2062_00	 OD_sysMaxStationCurrent                                     
 206A_00	 OD_sysMinimumChameleonCurrent                               
 2125_00	 OD_mainSocketType                                           
@@ -41,9 +44,11 @@
 4217_00	 OD_sensOptionalEnergyMeter3                                 
 4218_00	 OD_sensEnergyMeterType3                                     
 2174_01	 MaxImbalanceCurrent                                         
-2174_02	 MaxImbalanceCurrent                                         
+2174_02	 MaxImbalanceCurrent      
+```                                   
 	
-// Load balancing                                                                                               	
+// Load balancing       
+```                                                                                        	
 2064_01	 OD_sysLoadBalancingMode                                     
 2064_02	 OD_sysLoadBalancingMode                                     
 2067_00	 OD_sysMaxSmartMeterCurrent                                  
@@ -87,9 +92,11 @@
 3280_02	 OD_sysSolarCharging.greenShare                              
 3280_03	 OD_sysSolarCharging.comfortLevel                            
 3280_04	 OD_sysSolarCharging.overrideSocket1                         
-3280_05	 OD_sysSolarCharging.overrideSocket2                         
+3280_05	 OD_sysSolarCharging.overrideSocket2      
+```                   
 	
-// Authorization                                                                                                	
+// Authorization                 
+```                                                                               	
 2063_00	 OD_sysPlugAndChargeIdentifier                               
 2094_00	 OD_commConcurrentTxAction                                   
 2095_00	 OD_commStopTransactionOnInvalidId                           
@@ -108,9 +115,11 @@
 2184_00	 OD_mainNonChargingReportThreshold                           
 2188_00	 OD_mainDPSGiroeMethodStatus                                 
 2192_00	 OD_mainHasOTSPaymentTerminal                                
-2400_01	 OD_masterTagVars.isEnabled                                  
+2400_01	 OD_masterTagVars.isEnabled   
+```                               
 	
-// Connectivity                  	
+// Connectivity       
+```           	
 2076_00	 OD_commBackOfficeShortName                                  
 2077_00	 OD_commConnectMethod                                        
 2052_01	 OD_sysBoardSerial_value                                     
@@ -223,9 +232,11 @@
 2723_00	 OD_securitySecurityProfile                                  
 2723_01	 BackOfficeAuthorizationKey                                  
 3258_00	 OD_minStatusDuration
-5230_00	 OD_registerMeterValueIncludePhases                          
+5230_00	 OD_registerMeterValueIncludePhases      
+```                    
 	
-// Interface                                                                                                    	
+// Interface              
+```                                                                                      	
 205D_00	 OD_sysLanguage                                              
 2061_01	 OD_sysIntensity_auto                                        
 2061_02	 OD_sysIntensity_intensity                                   
@@ -237,9 +248,11 @@
 3262_02	 OD_dispDisplayPricing.startPrice                            
 3262_03	 OD_dispDisplayPricing.energyPrice                           
 3262_04	 OD_dispDisplayPricing.minutePrice                           
-3262_05	 OD_dispDisplayPricing.showDisclaimer                        
+3262_05	 OD_dispDisplayPricing.showDisclaimer    
+```                    
 	
-// Alerts                                                                                                       	
+// Alerts               
+```                                                                                        	
 2181_00	 OD_mainRCDDelayTime                                         
 2070_00	 OD_sysRCDActionImmediate                                    
 2202_00	 OD_sensTemperatureAlarmLow                                  
@@ -253,9 +266,11 @@
 2216_00	 OD_sensAccelerometerLogInterval                             
 2210_00	 OD_sensAccelerometerSetpointX                               
 2250_00	 OD_sensTamper
-21B0_00	 OD_sysPEDETEnabled                                          
+21B0_00	 OD_sysPEDETEnabled        
+```                                  
 	
-// Live monitoring                                                                                              	
+// Live monitoring   
+```                                                                                           	
 2056_00	 OD_sysBootCount                                             
 2060_00	 OD_sysUpTime                                                
 2201_00	 OD_sensTemperatureValue                                     
@@ -364,7 +379,7 @@
 5221_14	 meter4_powerRealL2                                          
 5221_15	 meter4_powerRealL3                                          
 5221_16	 meter4_powerRealSum                                         
-
+```
 
 
 # Meter Values:
@@ -420,5 +435,6 @@
 20, "Active Power L2 (kW)", 
 21, "Active Power L3 (kW)", 
 22, "Active Power Total (kW)", 
+```
 
 
