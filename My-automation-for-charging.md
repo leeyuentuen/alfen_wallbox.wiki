@@ -1,4 +1,4 @@
-relate to this to add some documentation: https://github.com/leeyuentuen/alfen_wallbox/issues/83
+Related to this to add some documentation: https://github.com/leeyuentuen/alfen_wallbox/issues/83
 
 What I've done is put them in 3 automation (only use when I use comfort):
 first: if the active power of my P1 is higher then 4000, then I will put my wallbox to 0A:
